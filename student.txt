@@ -1,0 +1,4 @@
+import database
+print("Student Record System")
+print("Welcome")
+print("Version 1")
